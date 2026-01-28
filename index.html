@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Round Sunglasses M94 | Premium UV400 Protection</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Round Sunglasses M94 - Vintage style with modern UV400 protection. Shop now with free shipping.">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-red: #fe2c55;
+      --primary-dark: #161823;
+      --accent-teal: #25f4ee;
+      --text-gray: #545454;
+      --bg-light: #f8f8f8;
+    }
+
+    * {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body, html {
+      overflow-x: hidden !important;
+      background-color: #fff !important;
+    }
+
+    .swiper-slide-thumb-active {
+      border: 2px solid var(--primary-red);
+      border-radius: 8px;
+    }
+
+    .swiper-pagination {
+      display: none;
+    }
+
+    /* TikTok Shop USA Header Style */
+    .shop-header {
+      background: linear-gradient(135deg, #000 0%, #1a1a2e 100%);
+      padding: 12px 16px;
+    }
+
+    .shop-header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .shop-logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .shop-logo svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .shop-logo span {
+      color: white;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .shop-badge {
+      background: var(--primary-red);
+      color: white;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* Price Display */
+    .price-current {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--primary-red);
+    }
+
+    .price-original {
+      color: #999;
+      text-decoration: line-through;
+      font-size: 16px;
+    }
+
+    .discount-badge {
+      background: linear-gradient(135deg, var(--primary-red) 0%, #ff6b6b 100%);
+      color: white;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    /* Review Stars */
+    .star-filled {
+      color: #ffc107;
+    }
+
+    /* Product Gallery */
+    .gallery-counter {
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(4px);
+      color: white;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+
+    /* Thumbnail Gallery */
+    .thumb-item {
+      border: 2px solid transparent;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .thumb-item.active {
+      border-color: var(--primary-red);
+    }
+
+    .thumb-item:hover {
+      transform: scale(1.05);
+    }
+
+    /* Deal Timer */
+    .deal-timer {
+      background: linear-gradient(90deg, #ff4757 0%, #ff6b81 100%);
+      color: white;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .timer-digit {
+      background: rgba(0,0,0,0.2);
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-family: 'DM Sans', monospace;
+      font-weight: 700;
+    }
+
+    /* Trust Badges */
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background: var(--bg-light);
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .trust-badge svg {
+      flex-shrink: 0;
+    }
+
+    /* Review Cards */
+    .review-card {
+      background: white;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      border: 1px solid #f0f0f0;
+    }
+
+    .review-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .verified-badge {
+      background: #25f4ee;
+      color: #000;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 10px;
+      font-weight: 600;
+    }
+
+    /* Bottom Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: white;
+      border-top: 1px solid #eee;
+      padding: 12px 16px;
+      z-index: 100;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.08);
+    }
+
+    .buy-btn {
+      background: var(--primary-red);
+      color: white;
+      font-weight: 700;
+      padding: 14px 32px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      transition: all 0.2s ease;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .buy-btn:hover {
+      background: #e02850;
+      transform: translateY(-1px);
+    }
+
+    /* Shopify Buy Button Custom Styles */
+    #shopify-buy-btn {
+      display: inline-block;
+    }
+
+    /* Animations */
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(254, 44, 85, 0.4); }
+      50% { box-shadow: 0 0 0 10px rgba(254, 44, 85, 0); }
+    }
+
+    .pulse-animation {
+      animation: pulse-glow 2s infinite;
+    }
+
+    @keyframes slide-up {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-slide-up {
+      animation: slide-up 0.5s ease-out forwards;
+    }
+
+    /* Stock Alert */
+    .stock-alert {
+      background: linear-gradient(90deg, #fff5f5 0%, #fff 100%);
+      border-left: 3px solid var(--primary-red);
+      padding: 10px 14px;
+      border-radius: 0 8px 8px 0;
+      font-size: 13px;
+    }
+
+    /* Shipping Info */
+    .shipping-info {
+      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+      border-radius: 10px;
+      padding: 14px;
+    }
+
+    /* Image zoom effect */
+    .product-image {
+      transition: transform 0.3s ease;
+    }
+
+    .product-image:hover {
+      transform: scale(1.02);
+    }
+
+    /* Hide swiper arrows on mobile */
+    .swiper-button-next, .swiper-button-prev {
+      display: none !important;
+    }
+
+    /* Review images grid */
+    .review-images-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .review-image-item {
+      aspect-ratio: 1;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .review-image-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body class="bg-white">
+
+  <!-- TikTok Shop USA Style Header -->
+  <header class="shop-header">
+    <div class="shop-header-content">
+      <div class="shop-logo">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M34.1451 0H26.0556V32.6956C26.0556 36.5913 22.9444 39.7913 19.0727 39.7913C15.2009 39.7913 12.0897 36.5913 12.0897 32.6956C12.0897 28.8695 15.1311 25.7391 18.8632 25.6V17.3913C10.6339 17.5304 4 24.2434 4 32.6956C4 41.2173 10.7736 48 19.1425 48C27.5765 48 34.2153 41.1478 34.2153 32.6956V15.9304C37.1867 18.1043 40.8489 19.4087 44.7206 19.4783V11.2695C38.8997 11.0609 34.1451 6.06956 34.1451 0Z" fill="white"/>
+        </svg>
+        <span>TikTok Shop</span>
+        <span class="shop-badge">USA</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button class="text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+        </button>
+        <button class="text-white relative">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"></circle><circle cx="19" cy="21" r="1"></circle><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path></svg>
+          <span class="absolute -top-1 -right-1 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Gallery -->
+  <div class="relative bg-white">
+    <div class="swiper main-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l640.jpg?v=1757971030&width=1440" class="w-full product-image" alt="Round Sunglasses M94 - Main View" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_1.png?v=1757971030" class="w-full product-image" alt="Round Sunglasses M94 - Side View" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_3.png?v=1757971030" class="w-full product-image" alt="Round Sunglasses M94 - Detail" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_4.png?v=1757971030" class="w-full product-image" alt="Round Sunglasses M94 - Front View" />
+        </div>
+        <div class="swiper-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_2.png?v=1757971030" class="w-full product-image" alt="Round Sunglasses M94 - Angle View" />
+        </div>
+      </div>
+
+      <!-- Counter Badge -->
+      <div class="absolute bottom-4 right-4 gallery-counter z-10" id="counter">1/5</div>
+    </div>
+  </div>
+
+  <!-- Thumbnail Gallery -->
+  <div class="px-4 py-3 flex gap-2 overflow-x-auto bg-white">
+    <div class="thumb-item active w-16 h-16 flex-shrink-0" onclick="goToSlide(0)">
+      <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l640.jpg?v=1757971030&width=1440" class="w-full h-full object-cover" alt="Thumb 1" />
+    </div>
+    <div class="thumb-item w-16 h-16 flex-shrink-0" onclick="goToSlide(1)">
+      <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_1.png?v=1757971030" class="w-full h-full object-cover" alt="Thumb 2" />
+    </div>
+    <div class="thumb-item w-16 h-16 flex-shrink-0" onclick="goToSlide(2)">
+      <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_3.png?v=1757971030" class="w-full h-full object-cover" alt="Thumb 3" />
+    </div>
+    <div class="thumb-item w-16 h-16 flex-shrink-0" onclick="goToSlide(3)">
+      <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_4.png?v=1757971030" class="w-full h-full object-cover" alt="Thumb 4" />
+    </div>
+    <div class="thumb-item w-16 h-16 flex-shrink-0" onclick="goToSlide(4)">
+      <img src="https://cdn.shopify.com/s/files/1/0956/9838/7251/files/s-l1600_2.png?v=1757971030" class="w-full h-full object-cover" alt="Thumb 5" />
+    </div>
+  </div>
+
+  <!-- Product Info Section -->
+  <div class="bg-white px-4 py-4">
+    
+    <!-- Flash Sale Banner -->
+    <div class="mb-4 animate-slide-up">
+      <div class="deal-timer pulse-animation">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>Flash Deal ends in</span>
+        <span class="timer-digit" id="timer-hours">02</span>
+        <span>:</span>
+        <span class="timer-digit" id="timer-mins">47</span>
+        <span>:</span>
+        <span class="timer-digit" id="timer-secs">33</span>
+      </div>
+    </div>
+
+    <!-- Price Section -->
+    <div class="flex items-baseline gap-3 mb-2">
+      <span class="price-current">$54.90</span>
+      <span class="price-original">$110.00</span>
+      <span class="discount-badge">50% OFF</span>
+    </div>
+
+    <!-- Stock Alert -->
+    <div class="stock-alert mb-4 flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fe2c55" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+      <span><strong>Only 23 left</strong> — 147 people viewing this right now</span>
+    </div>
+
+    <!-- Product Title -->
+    <h1 class="text-lg font-semibold text-gray-900 leading-tight mb-3">
+      Round Sunglasses M94 — Vintage Style Premium UV400 Protection Unisex Fashion Eyewear
+    </h1>
+
+    <!-- Rating & Sales -->
+    <div class="flex items-center gap-2 text-sm text-gray-600 mb-4">
+      <div class="flex items-center gap-1">
+        <span class="star-filled">★★★★★</span>
+        <span class="font-semibold text-gray-900">4.9</span>
+      </div>
+      <span class="text-gray-400">|</span>
+      <span>2,847 reviews</span>
+      <span class="text-gray-400">|</span>
+      <span>12.4K sold</span>
+    </div>
+
+    <!-- Shipping Info -->
+    <div class="shipping-info mb-4">
+      <div class="flex items-center gap-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        <div>
+          <p class="font-semibold text-green-700">FREE Shipping</p>
+          <p class="text-sm text-gray-600">Estimated delivery: <strong>7-12 business days</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust Badges -->
+    <div class="grid grid-cols-2 gap-3 mb-4">
+      <div class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+        <span>Buyer Protection</span>
+      </div>
+      <div class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+        <span>Free Returns 30 Days</span>
+      </div>
+      <div class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+        <span>Secure Payment</span>
+      </div>
+      <div class="trust-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        <span>24/7 Support</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Divider -->
+  <div class="h-2 bg-gray-100"></div>
+
+  <!-- Product Description -->
+  <div class="bg-white px-4 py-5">
+    <h2 class="text-lg font-semibold mb-4">Product Details</h2>
+    <div class="space-y-3 text-sm text-gray-700 leading-relaxed">
+      <p>Elevate your style with the <strong>Round Sunglasses M94</strong> — a perfect blend of vintage aesthetics and modern functionality. These premium sunglasses feature a classic round frame design that complements all face shapes.</p>
+      
+      <div class="bg-gray-50 rounded-lg p-4 mt-4">
+        <h3 class="font-semibold text-gray-900 mb-2">Key Features:</h3>
+        <ul class="space-y-2">
+          <li class="flex items-start gap-2">
+            <span class="text-green-500 mt-0.5">✓</span>
+            <span><strong>UV400 Protection</strong> — Blocks 100% of harmful UVA/UVB rays</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-green-500 mt-0.5">✓</span>
+            <span><strong>Lightweight Frame</strong> — Premium metal alloy, only 28g</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-green-500 mt-0.5">✓</span>
+            <span><strong>Polarized Lenses</strong> — Reduces glare for crystal-clear vision</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-green-500 mt-0.5">✓</span>
+            <span><strong>Unisex Design</strong> — Perfect for men and women</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="text-green-500 mt-0.5">✓</span>
+            <span><strong>Includes</strong> — Protective case, cleaning cloth & box</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold text-gray-900 mb-2">Specifications:</h3>
+        <div class="grid grid-cols-2 gap-2 text-sm">
+          <div class="bg-gray-50 p-2 rounded">
+            <span class="text-gray-500">Frame Width:</span>
+            <span class="font-medium"> 145mm</span>
+          </div>
+          <div class="bg-gray-50 p-2 rounded">
+            <span class="text-gray-500">Lens Width:</span>
+            <span class="font-medium"> 52mm</span>
+          </div>
+          <div class="bg-gray-50 p-2 rounded">
+            <span class="text-gray-500">Bridge:</span>
+            <span class="font-medium"> 20mm</span>
+          </div>
+          <div class="bg-gray-50 p-2 rounded">
+            <span class="text-gray-500">Temple:</span>
+            <span class="font-medium"> 140mm</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="h-2 bg-gray-100"></div>
+
+  <!-- Reviews Section -->
+  <div class="bg-white px-4 py-5">
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-lg font-semibold">Customer Reviews</h2>
+      <span class="text-sm text-gray-500">See all →</span>
+    </div>
+
+    <!-- Rating Summary -->
+    <div class="flex items-center gap-4 mb-5 p-4 bg-gray-50 rounded-xl">
+      <div class="text-center">
+        <div class="text-4xl font-bold text-gray-900">4.9</div>
+        <div class="text-sm text-gray-500">out of 5</div>
+      </div>
+      <div class="flex-1">
+        <div class="flex items-center gap-1 text-lg star-filled mb-1">★★★★★</div>
+        <div class="text-sm text-gray-600">Based on 2,847 reviews</div>
+        <div class="flex gap-2 mt-2">
+          <span class="text-xs bg-white px-2 py-1 rounded-full border">📸 892 with photos</span>
+          <span class="text-xs bg-white px-2 py-1 rounded-full border">✨ 98% positive</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Individual Reviews -->
+    <div class="space-y-4">
+      
+      <!-- Review 1 -->
+      <div class="review-card">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah M." class="review-avatar" />
+          <div class="flex-1">
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-900">Sarah M.</span>
+              <span class="verified-badge">Verified Buyer</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm text-gray-500">
+              <span class="star-filled text-sm">★★★★★</span>
+              <span>2 days ago</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-gray-700 mb-3">Absolutely love these sunglasses! 😍 The quality is incredible for the price. They feel so premium and the UV protection is legit. Already getting compliments everywhere I go. Shipping was fast too — arrived in just 9 days!</p>
+        <div class="review-images-grid">
+          <div class="review-image-item">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=200&h=200&fit=crop" alt="Review photo" />
+          </div>
+          <div class="review-image-item">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=200&h=200&fit=crop" alt="Review photo" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael T." class="review-avatar" />
+          <div class="flex-1">
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-900">Michael T.</span>
+              <span class="verified-badge">Verified Buyer</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm text-gray-500">
+              <span class="star-filled text-sm">★★★★★</span>
+              <span>5 days ago</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-gray-700 mb-3">Best purchase I've made this year! These frames are super lightweight and comfortable. I wear them all day without any discomfort. The vintage look is exactly what I was looking for. 10/10 would recommend! 🔥</p>
+        <div class="review-images-grid">
+          <div class="review-image-item">
+            <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?w=200&h=200&fit=crop" alt="Review photo" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily R." class="review-avatar" />
+          <div class="flex-1">
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-900">Emily R.</span>
+              <span class="verified-badge">Verified Buyer</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm text-gray-500">
+              <span class="star-filled text-sm">★★★★★</span>
+              <span>1 week ago</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-gray-700">Finally found the perfect round sunglasses! These look even better in person than in the photos. The polarized lenses make such a difference when driving. Great quality case included too. Will definitely buy more colors! 💯</p>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="review-card">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="David K." class="review-avatar" />
+          <div class="flex-1">
+            <div class="flex items-center gap-2">
+              <span class="font-semibold text-gray-900">David K.</span>
+              <span class="verified-badge">Verified Buyer</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm text-gray-500">
+              <span class="star-filled text-sm">★★★★★</span>
+              <span>1 week ago</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-sm text-gray-700">Bought these for my beach vacation and they were perfect! Stylish, comfortable, and the UV protection is exactly what I needed. My girlfriend loved them so much I had to order another pair for her. Amazing value! 🏖️</p>
+      </div>
+
+    </div>
+
+    <!-- Review Stats -->
+    <div class="flex flex-wrap gap-2 mt-4 pt-4 border-t">
+      <span class="text-xs bg-gray-100 px-3 py-1.5 rounded-full font-medium">📸 With photos (892)</span>
+      <span class="text-xs bg-gray-100 px-3 py-1.5 rounded-full font-medium">⭐ 5 stars (2,534)</span>
+      <span class="text-xs bg-gray-100 px-3 py-1.5 rounded-full font-medium">⭐ 4 stars (267)</span>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="h-2 bg-gray-100"></div>
+
+  <!-- Store Info -->
+  <div class="bg-white px-4 py-4">
+    <div class="flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-gradient-to-br from-gray-900 to-gray-700 rounded-full flex items-center justify-center">
+          <span class="text-white font-bold text-lg">M</span>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-semibold">M94 Official Store</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#25f4ee"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01" fill="none" stroke="#25f4ee" stroke-width="2"></polyline></svg>
+          </div>
+          <p class="text-xs text-gray-500">98% positive feedback • 12.4K sold</p>
+        </div>
+      </div>
+      <button class="px-4 py-1.5 border border-gray-300 rounded-full text-sm font-medium hover:bg-gray-50 transition">
+        Follow
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-white px-4 py-6 border-t mt-2" style="padding-bottom: 100px;">
+    <div class="space-y-3 text-sm">
+      <details class="group">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center py-2 border-b">
+          Start Shopping <span class="text-gray-400">›</span>
+        </summary>
+        <ul class="mt-2 text-gray-600 space-y-2 pb-2">
+          <li><a href="#" class="hover:text-gray-900">Best Sellers</a></li>
+          <li><a href="#" class="hover:text-gray-900">New Arrivals</a></li>
+          <li><a href="#" class="hover:text-gray-900">Deals</a></li>
+        </ul>
+      </details>
+
+      <details class="group">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center py-2 border-b">
+          Customer Support <span class="text-gray-400">›</span>
+        </summary>
+        <ul class="mt-2 text-gray-600 space-y-2 pb-2">
+          <li><a href="#" class="hover:text-gray-900">Help Center</a></li>
+          <li><a href="#" class="hover:text-gray-900">Contact Us</a></li>
+          <li><a href="#" class="hover:text-gray-900">Track Order</a></li>
+        </ul>
+      </details>
+
+      <details class="group">
+        <summary class="cursor-pointer font-semibold flex justify-between items-center py-2 border-b">
+          Legal <span class="text-gray-400">›</span>
+        </summary>
+        <ul class="mt-2 text-gray-600 space-y-2 pb-2">
+          <li><a href="#" class="hover:text-gray-900">Privacy Policy</a></li>
+          <li><a href="#" class="hover:text-gray-900">Terms of Service</a></li>
+          <li><a href="#" class="hover:text-gray-900">Refund Policy</a></li>
+        </ul>
+      </details>
+    </div>
+
+    <div class="mt-6 pt-4 border-t text-center text-xs text-gray-400">
+      <p>© 2025 M94 Official Store. All rights reserved.</p>
+      <div class="flex justify-center gap-4 mt-3">
+        <span>🚚 Free Shipping</span>
+        <span>🔒 Secure Checkout</span>
+        <span>↩️ Easy Returns</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Bottom Bar with Shopify Buy Button -->
+  <div class="bottom-bar">
+    <div class="flex items-center justify-between">
+      <!-- Left Icons -->
+      <div class="flex items-center gap-5">
+        <div class="flex flex-col items-center text-xs text-gray-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          <span class="mt-0.5">Store</span>
+        </div>
+        <div class="flex flex-col items-center text-xs text-gray-500">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <span class="mt-0.5">Chat</span>
+        </div>
+      </div>
+
+      <!-- Shopify Buy Button Container -->
+      <div class="flex items-center gap-2">
+        <div id="product-component-1769452787017"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopify Buy Button Script -->
+  <script type="text/javascript">
+  (function () {
+    var scriptURL = 'https://sdks.shopifycdn.com/buy-button/latest/buy-button-storefront.min.js';
+    if (window.ShopifyBuy) {
+      if (window.ShopifyBuy.UI) {
+        ShopifyBuyInit();
+      } else {
+        loadScript();
+      }
+    } else {
+      loadScript();
+    }
+    function loadScript() {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = scriptURL;
+      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(script);
+      script.onload = ShopifyBuyInit;
+    }
+    function ShopifyBuyInit() {
+      var client = ShopifyBuy.buildClient({
+        domain: '8qe206-ib.myshopify.com',
+        storefrontAccessToken: 'eaa18cbefd72954d4973da448ccf8c8f',
+      });
+      ShopifyBuy.UI.onReady(client).then(function (ui) {
+        ui.createComponent('product', {
+          id: '15184456057218',
+          node: document.getElementById('product-component-1769452787017'),
+          moneyFormat: '%24%7B%7Bamount%7D%7D',
+          options: {
+    "product": {
+      "styles": {
+        "product": {
+          "@media (min-width: 601px)": {
+            "max-width": "calc(25% - 20px)",
+            "margin-left": "20px",
+            "margin-bottom": "50px"
+          }
+        },
+        "button": {
+          "font-family": "DM Sans, sans-serif",
+          "font-weight": "700",
+          "font-size": "15px",
+          "padding": "14px 32px",
+          "letter-spacing": "0.5px",
+          "text-transform": "uppercase",
+          "border-radius": "8px",
+          ":hover": {
+            "background-color": "#e02850"
+          },
+          "background-color": "#fe2c55",
+          ":focus": {
+            "background-color": "#fe2c55"
+          }
+        }
+      },
+      "contents": {
+        "img": false,
+        "title": false,
+        "price": false
+      },
+      "text": {
+        "button": "Buy Now"
+      },
+      "googleFonts": [
+        "DM Sans"
+      ]
+    },
+    "productSet": {
+      "styles": {
+        "products": {
+          "@media (min-width: 601px)": {
+            "margin-left": "-20px"
+          }
+        }
+      }
+    },
+    "modalProduct": {
+      "contents": {
+        "img": false,
+        "imgWithCarousel": true,
+        "button": false,
+        "buttonWithQuantity": true
+      },
+      "styles": {
+        "product": {
+          "@media (min-width: 601px)": {
+            "max-width": "100%",
+            "margin-left": "0px",
+            "margin-bottom": "0px"
+          }
+        },
+        "button": {
+          "font-family": "DM Sans, sans-serif",
+          "font-weight": "700",
+          "font-size": "15px",
+          "padding": "14px 32px",
+          "letter-spacing": "0.5px",
+          "text-transform": "uppercase",
+          "border-radius": "8px",
+          ":hover": {
+            "background-color": "#e02850"
+          },
+          "background-color": "#fe2c55",
+          ":focus": {
+            "background-color": "#fe2c55"
+          }
+        }
+      },
+      "googleFonts": [
+        "DM Sans"
+      ],
+      "text": {
+        "button": "Add to cart"
+      }
+    },
+    "option": {},
+    "cart": {
+      "styles": {
+        "button": {
+          "font-family": "DM Sans, sans-serif",
+          "font-weight": "700",
+          "text-transform": "uppercase",
+          "border-radius": "8px",
+          ":hover": {
+            "background-color": "#e02850"
+          },
+          "background-color": "#fe2c55",
+          ":focus": {
+            "background-color": "#fe2c55"
+          }
+        },
+        "title": {
+          "color": "#161823"
+        },
+        "header": {
+          "color": "#161823"
+        },
+        "lineItems": {
+          "color": "#161823"
+        },
+        "subtotalText": {
+          "color": "#161823"
+        },
+        "subtotal": {
+          "color": "#161823"
+        },
+        "notice": {
+          "color": "#545454"
+        },
+        "currency": {
+          "color": "#161823"
+        },
+        "close": {
+          "color": "#545454",
+          ":hover": {
+            "color": "#161823"
+          }
+        },
+        "empty": {
+          "color": "#545454"
+        },
+        "noteDescription": {
+          "color": "#545454"
+        },
+        "discountText": {
+          "color": "#545454"
+        },
+        "discountIcon": {
+          "fill": "#545454"
+        },
+        "discountAmount": {
+          "color": "#545454"
+        }
+      },
+      "text": {
+        "total": "Subtotal",
+        "notice": "",
+        "button": "Checkout"
+      },
+      "googleFonts": [
+        "DM Sans"
+      ]
+    },
+    "toggle": {
+      "styles": {
+        "toggle": {
+          "font-family": "DM Sans, sans-serif",
+          "background-color": "#fe2c55",
+          ":hover": {
+            "background-color": "#e02850"
+          },
+          ":focus": {
+            "background-color": "#fe2c55"
+          }
+        }
+      },
+      "googleFonts": [
+        "DM Sans"
+      ]
+    },
+    "lineItem": {
+      "styles": {
+        "variantTitle": {
+          "color": "#545454"
+        },
+        "title": {
+          "color": "#161823"
+        },
+        "price": {
+          "color": "#161823"
+        },
+        "fullPrice": {
+          "color": "#545454"
+        },
+        "discount": {
+          "color": "#fe2c55"
+        },
+        "discountIcon": {
+          "fill": "#fe2c55"
+        },
+        "quantity": {
+          "color": "#161823"
+        },
+        "quantityIncrement": {
+          "color": "#161823",
+          "border-color": "#e0e0e0"
+        },
+        "quantityDecrement": {
+          "color": "#161823",
+          "border-color": "#e0e0e0"
+        },
+        "quantityInput": {
+          "color": "#161823",
+          "border-color": "#e0e0e0"
+        }
+      }
+    }
+  },
+        });
+      });
+    }
+  })();
+  </script>
+
+  <!-- Swiper & Timer Scripts -->
+  <script>
+    // Initialize Swiper
+    const mainSwiper = new Swiper(".main-swiper", {
+      loop: false,
+      on: {
+        slideChange: function () {
+          document.getElementById("counter").textContent = (mainSwiper.realIndex + 1) + "/5";
+          // Update thumbnails
+          document.querySelectorAll('.thumb-item').forEach((thumb, index) => {
+            thumb.classList.toggle('active', index === mainSwiper.realIndex);
+          });
+        }
+      }
+    });
+
+    // Thumbnail click handler
+    function goToSlide(index) {
+      mainSwiper.slideTo(index);
+    }
+
+    // Countdown Timer
+    let totalSeconds = 10053; // ~2h 47m 33s
+
+    function updateTimer() {
+      const hours = Math.floor(totalSeconds / 3600).toString().padStart(2, '0');
+      const mins = Math.floor((totalSeconds % 3600) / 60).toString().padStart(2, '0');
+      const secs = (totalSeconds % 60).toString().padStart(2, '0');
+
+      document.getElementById('timer-hours').textContent = hours;
+      document.getElementById('timer-mins').textContent = mins;
+      document.getElementById('timer-secs').textContent = secs;
+
+      if (totalSeconds > 0) {
+        totalSeconds--;
+        setTimeout(updateTimer, 1000);
+      }
+    }
+
+    updateTimer();
+
+    // Initialize Feather Icons
+    feather.replace();
+  </script>
+
+</body>
+</html>
